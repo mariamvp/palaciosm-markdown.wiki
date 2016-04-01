@@ -34,3 +34,7 @@ Este texto contiene un [enlace a la web de la *International Journal of Speech, 
 ### **Metodología**
 
 La lingüística forense utiliza *técnicas derivadas de las nuevas tecnologías y la estadística* , es decir, que el desarrollo de la investigación y el servicio de peritaje en lingüística forense se realiza habitualmente a partir de un conjunto de herramientas informáticas y técnicas estadísticas que posibilitan opiniones, actuaciones y asesoramiento científicos y profesionales de alta competencia y fiabilidad por parte de los lingüistas forenses, para su posterior utilización desde distintas instituciones y organismos públicos (ministerio público, policía) y privados (empresas), y para profesionales diversos (jueces, abogados defensores, psicólogos, médicos). En cualquier caso, las pruebas periciales que se presentan no son nunca pruebas definitivas ni concluyentes, sino más bien complementarias de otros tipos de evidencias o bien para introducir una duda razonable.
+
+
+
+**ESTA ES MI PRÁCTICA 2 DE LMWEB 2016.**
